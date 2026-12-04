@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AirportSearchEngine/AirportSearchEngine.vcxproj" Id="03d000d9-84b5-4c19-9194-6aadb90c0a3e" />
+</Solution>
